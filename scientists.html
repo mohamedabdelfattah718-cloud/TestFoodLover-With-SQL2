@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="آراء وطلبات أبرز العلماء والشخصيات المرموقة في مطعم Food Lover.">
+    <title>طلبات وآراء العلماء | مطعم Food Lover</title>
+    
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .scientists-hero {
+            padding-top: 150px;
+            padding-bottom: 60px;
+            text-align: center;
+            background-image: var(--hero-overlay), url('gallery3.jpeg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .scientists-hero h1 {
+            font-size: 3.5rem;
+            color: var(--primary-gold);
+            margin-bottom: 20px;
+        }
+        .scientists-hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+            color: var(--text-white);
+        }
+        
+        .scientists-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            padding: 80px 7%;
+        }
+        .scientist-card {
+            background: var(--bg-dark-card);
+            border: 1px solid var(--border-glass);
+            border-radius: var(--border-radius-md);
+            padding: 40px;
+            position: relative;
+            box-shadow: var(--shadow-premium);
+            transition: var(--transition-smooth);
+        }
+        .scientist-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-gold);
+        }
+        .scientist-icon {
+            font-size: 3rem;
+            color: var(--primary-gold);
+            margin-bottom: 25px;
+        }
+        .scientist-name {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+        .scientist-field {
+            color: var(--primary-gold);
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+        .scientist-request {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 15px;
+            border-radius: var(--border-radius-sm);
+            border-right: 3px solid var(--primary-gold);
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+        .scientist-opinion {
+            font-style: italic;
+            line-height: 1.8;
+            position: relative;
+            padding-right: 25px;
+        }
+        .scientist-opinion i {
+            position: absolute;
+            right: 0;
+            top: 5px;
+            color: rgba(197, 168, 92, 0.4);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- --- HEADER / NAVIGATION --- -->
+    <header id="header">
+        <div class="nav-container">
+            <a href="index.html" class="logo" id="nav-logo">
+                <img src="logo.png" alt="Food Lover Logo">
+                <span class="logo-text">Food Lover</span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="index.html#home" class="nav-link" id="link-home" data-i18n="nav-home">الرئيسية</a>
+                <a href="index.html#menu" class="nav-link" id="link-menu" data-i18n="nav-menu">قائمة الطعام</a>
+                <a href="scientists.html" class="nav-link active" id="link-scientists" data-i18n="nav-scientists">طلبات العلماء</a>
+            </nav>
+            <div class="nav-actions">
+                <div class="nav-icon" id="theme-toggle-btn" title="تغيير المظهر">
+                    <i class="fa-solid fa-sun"></i>
+                </div>
+                <div class="nav-icon" id="lang-toggle-btn" title="تغيير اللغة" style="font-weight: 700; font-size: 1.1rem; display: flex; align-items: center; justify-content: center;">
+                    EN
+                </div>
+                <div class="menu-toggle nav-icon" id="mobile-menu-toggle" title="القائمة">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="scientists-hero">
+        <h1>طلبات وآراء العلماء</h1>
+        <p>نعتز في مطعم Food Lover بأننا كنا الوجهة المفضلة لنخبة من أعظم العقول والعلماء. تعرف على طلباتهم الخاصة ورأيهم في أطباقنا الفاخرة.</p>
+    </section>
+
+    <div class="scientists-grid">
+        <!-- Scientist 1 -->
+        <div class="scientist-card">
+            <i class="fa-solid fa-microscope scientist-icon"></i>
+            <h3 class="scientist-name">العالم أحمد زويل</h3>
+            <span class="scientist-field">عالم الكيمياء الحائز على نوبل</span>
+            <div class="scientist-request">
+                <strong>الطلب الخاص:</strong> قهوة تركية مضبوطة بدقة متناهية مع حلوى التارت بالتوت.
+            </div>
+            <div class="scientist-opinion">
+                <i class="fa-solid fa-quote-right"></i>
+                "كما يتطلب العلم دقة في قياس الفيمتو ثانية، فإن طهاتكم يمتلكون دقة مذهلة في مزج النكهات. تجربة فريدة ترتقي بحواس التذوق."
+            </div>
+        </div>
+
+        <!-- Scientist 2 -->
+        <div class="scientist-card">
+            <i class="fa-solid fa-atom scientist-icon"></i>
+            <h3 class="scientist-name">د. مصطفى محمود</h3>
+            <span class="scientist-field">مفكر وعالم وطبيب</span>
+            <div class="scientist-request">
+                <strong>الطلب الخاص:</strong> فطور بسيط من الجبن والعسل الطبيعي وحساء العدس الساخن.
+            </div>
+            <div class="scientist-opinion">
+                <i class="fa-solid fa-quote-right"></i>
+                "في تأمل الطبيعة ومكوناتها التي تقدمونها نجد إعجازاً للخالق. الطعام هنا ليس مجرد وجبة، بل هو رحلة صامتة تتأمل فيها نعم الله في أبهى صورها."
+            </div>
+        </div>
+
+        <!-- Scientist 3 -->
+        <div class="scientist-card">
+            <i class="fa-solid fa-space-awesome scientist-icon"></i>
+            <h3 class="scientist-name">د. فاروق الباز</h3>
+            <span class="scientist-field">عالم الفضاء والجيولوجيا</span>
+            <div class="scientist-request">
+                <strong>الطلب الخاص:</strong> شريحة لحم مشوية (ستيك الأنجوس) وتشكيلة من الخضار العضوي.
+            </div>
+            <div class="scientist-opinion">
+                <i class="fa-solid fa-quote-right"></i>
+                "اكتشاف أعماق الفضاء يتطلب رؤية واسعة، واكتشاف الأطباق هنا يعكس خيالاً وإبداعاً لا حدود له. اللحم كان مطهياً بامتياز يتحدى الجاذبية."
+            </div>
+        </div>
+    </div>
+
+    <!-- --- FOOTER --- -->
+    <footer>
+        <div class="footer-bottom" style="border-top: none; padding-top: 0; justify-content: center;">
+            <p>&copy; ٢٠٢٦ مطعم Food Lover. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="supabase-config.js"></script>
+    <script src="translations.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

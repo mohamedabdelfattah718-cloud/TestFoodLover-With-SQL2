@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم والإدارة | مطعم Food Lover</title>
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Core Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-body">
+
+    <!-- --- ADMIN SECURE PASSCODE OVERLAY --- -->
+    <div class="admin-login-overlay" id="admin-login-screen">
+        <div class="login-card">
+            <i class="fa-solid fa-user-shield"></i>
+            <h2>تسجيل دخول الإدارة</h2>
+            <p>يرجى إدخال كلمة المرور للوصول للوحة تحكم المالك.<br><strong>(كلمة المرور الافتراضية: admin123)</strong></p>
+            <div class="login-password-container" style="margin: 20px 0;">
+                <input type="password" id="admin-password-input" class="form-control" placeholder="أدخل كلمة المرور..." style="width: 100%; text-align: center; letter-spacing: 2px;" autofocus>
+            </div>
+            <div id="login-error-message" style="color: #e74c3c; margin-top: -15px; margin-bottom: 20px; font-size: 0.85rem; font-weight: 600; display: none;">كلمة المرور خاطئة! يرجى إعادة المحاولة.</div>
+            <button class="btn-gold" id="login-submit-btn" style="width: 100%;"><i class="fa-solid fa-lock-open"></i> تأكيد الدخول</button>
+        </div>
+    </div>
+
+    <!-- --- MAIN ADMIN DASHBOARD --- -->
+    <div id="admin-dashboard-container" style="display: none;">
+        <!-- Header -->
+        <header class="admin-header">
+            <div class="admin-header-title">
+                <a href="index.html" target="_blank" title="عرض الموقع المباشر"><i class="fa-solid fa-utensils"></i></a>
+                <h1>لوحة إدارة منتجات مطعم Food Lover</h1>
+            </div>
+            <div class="admin-user-nav">
+                <!-- Theme Toggle -->
+                <div class="nav-icon" id="theme-toggle-btn" title="تغيير المظهر" style="cursor: pointer; font-size: 1.2rem; color: var(--text-white);">
+                    <i class="fa-solid fa-sun"></i>
+                </div>
+                <!-- Language Toggle -->
+                <div class="nav-icon" id="lang-toggle-btn" title="تغيير اللغة" style="cursor: pointer; font-weight: 700; font-size: 1.1rem; display: flex; align-items: center; justify-content: center; color: var(--text-white);">
+                    EN
+                </div>
+                <a href="index.html" class="btn-glass" style="padding: 8px 20px; font-size: 0.85rem;" target="_blank"><i class="fa-solid fa-square-arrow-up-right"></i> عرض الموقع</a>
+                <button class="btn-glass" onclick="openChangePasswordModal()" style="padding: 8px 20px; font-size: 0.85rem;"><i class="fa-solid fa-key"></i> تغيير كلمة المرور</button>
+                <button class="btn-gold" id="admin-logout-btn" style="padding: 8px 20px; font-size: 0.85rem; background: linear-gradient(135deg, #e74c3c, #c0392b); color: #fff;"><i class="fa-solid fa-power-off"></i> خروج</button>
+            </div>
+        </header>
+
+        <!-- Main Body -->
+        <main class="admin-main">
+            
+            <!-- Statistics Overview Cards -->
+            <div class="admin-stats-grid">
+                <!-- Stat 1: Total items -->
+                <div class="stat-card" id="stat-total-products">
+                    <div class="stat-icon"><i class="fa-solid fa-plate-wheat"></i></div>
+                    <div class="stat-info">
+                        <h3>إجمالي الأطباق</h3>
+                        <p id="stats-total-count">١٢</p>
+                    </div>
+                </div>
+                <!-- Stat 2: Discounted items -->
+                <div class="stat-card" id="stat-discounted-products">
+                    <div class="stat-icon" style="background: rgba(46, 204, 113, 0.1); color: #2ecc71;"><i class="fa-solid fa-tags"></i></div>
+                    <div class="stat-info">
+                        <h3>أطباق عليها تخفيض</h3>
+                        <p id="stats-sale-count">٣</p>
+                    </div>
+                </div>
+                <!-- Stat 3: Avg Price -->
+                <div class="stat-card" id="stat-avg-price">
+                    <div class="stat-icon" style="background: rgba(52, 152, 219, 0.1); color: #3498db;"><i class="fa-solid fa-coins"></i></div>
+                    <div class="stat-info">
+                        <h3>متوسط الأسعار</h3>
+                        <p id="stats-avg-price">٥٥.٥ ج.م</p>
+                    </div>
+                </div>
+                <!-- Stat 4: Hidden items -->
+                <div class="stat-card" id="stat-hidden-products">
+                    <div class="stat-icon" style="background: rgba(149, 165, 166, 0.1); color: #95a5a6;"><i class="fa-solid fa-eye-slash"></i></div>
+                    <div class="stat-info">
+                        <h3>أطباق مخفية</h3>
+                        <p id="stats-hidden-count">٠</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Products Table Section -->
+            <div class="admin-section">
+                <div class="admin-section-header" style="display: flex; justify-content: space-between; align-items: center;">
+                    <div>
+                        <h2><i class="fa-solid fa-list-check"></i> إدارة أسعار وخصومات الأطباق</h2>
+                        <p style="color: var(--text-muted); font-size: 0.85rem;">تعديل تفاصيل الأطباق والأسعار ونسب الخصم بشكل فوري ومباشر.</p>
+                    </div>
+                    <button class="btn-gold" id="admin-add-product-btn" onclick="openAddModal()"><i class="fa-solid fa-plus"></i> إضافة طبق جديد</button>
+                </div>
+
+                <div class="admin-table-container">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>صورة الطبق</th>
+                                <th>اسم الطبق</th>
+                                <th>الفئة</th>
+                                <th>السعر الحالي</th>
+                                <th>السعر الأصلي</th>
+                                <th>الخصم</th>
+                                <th>الحالة في الموقع</th>
+                                <th>إجراءات التعديل</th>
+                            </tr>
+                        </thead>
+                        <tbody id="admin-products-table-body">
+                            <!-- Dynamic Table Rows populated by admin.js from localStorage -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- --- EDIT PRODUCT DIALOG MODAL --- -->
+    <div class="admin-modal" id="admin-edit-modal">
+        <div class="admin-modal-card">
+            <div class="admin-modal-header">
+                <h3 id="edit-modal-title">تعديل بيانات الطبق</h3>
+                <span class="admin-modal-close" id="edit-modal-close-btn">&times;</span>
+            </div>
+            <div class="admin-modal-body">
+                <form class="admin-modal-form" id="admin-edit-product-form">
+                    <input type="hidden" id="edit-product-id">
+                    
+                    <div class="form-group">
+                        <label for="edit-product-name">اسم الطبق الفاخر *</label>
+                        <input type="text" id="edit-product-name" class="form-control" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="edit-product-image">رابط صورة الطبق *</label>
+                        <input type="text" id="edit-product-image" class="form-control" placeholder="مثال: food1.png" required>
+                    </div>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                        <div class="form-group">
+                            <label for="edit-product-category">الفئة *</label>
+                            <select id="edit-product-category" class="form-control" required>
+                                <option value="breakfast">الفطور</option>
+                                <option value="lunch">الغداء</option>
+                                <option value="dinner">العشاء</option>
+                                <option value="dessert">الحلويات</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="edit-product-rating">تقييم الطبق (نجوم) *</label>
+                            <input type="number" id="edit-product-rating" class="form-control" min="1" max="5" step="0.1" required>
+                        </div>
+                    </div>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                        <div class="form-group">
+                            <label for="edit-product-price">السعر الحالي (ج.م) *</label>
+                            <input type="number" id="edit-product-price" class="form-control" min="1" step="0.5" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="edit-product-original-price">السعر الأصلي (ج.م) - <span style="font-size: 0.75rem; color: var(--primary-gold);">للتخفيضات</span></label>
+                            <input type="number" id="edit-product-original-price" class="form-control" min="0" step="0.5" placeholder="أبقيه فارغاً إذا لا يوجد خصم">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="edit-product-desc">الوصف الشهي للطبق *</label>
+                        <textarea id="edit-product-desc" class="form-control" style="height: 80px;" required></textarea>
+                    </div>
+
+                    <div class="form-group" style="flex-direction: row; align-items: center; gap: 10px; margin-top: 5px;">
+                        <input type="checkbox" id="edit-product-visible" style="width: 18px; height: 18px; cursor: pointer;">
+                        <label for="edit-product-visible" style="cursor: pointer; user-select: none;">عرض هذا الطبق للزبائن في قائمة المأكولات الرئيسية</label>
+                    </div>
+                </form>
+            </div>
+            <div class="admin-modal-footer">
+                <button class="btn-glass" id="edit-modal-cancel-btn" style="padding: 10px 24px;">إلغاء</button>
+                <button type="submit" form="admin-edit-product-form" class="btn-gold" style="padding: 10px 24px;"><i class="fa-solid fa-save"></i> حفظ التغييرات</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- --- CHANGE PASSWORD DIALOG MODAL --- -->
+    <div class="admin-modal" id="admin-change-password-modal">
+        <div class="admin-modal-card" style="max-width: 400px;">
+            <div class="admin-modal-header">
+                <h3>تغيير كلمة المرور</h3>
+                <span class="admin-modal-close" onclick="closeChangePasswordModal()">&times;</span>
+            </div>
+            <div class="admin-modal-body">
+                <form class="admin-modal-form" id="admin-change-password-form">
+                    <div class="form-group">
+                        <label for="current-password">كلمة المرور الحالية *</label>
+                        <input type="password" id="current-password" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="new-password">كلمة المرور الجديدة *</label>
+                        <input type="password" id="new-password" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirm-new-password">تأكيد كلمة المرور الجديدة *</label>
+                        <input type="password" id="confirm-new-password" class="form-control" required>
+                    </div>
+                </form>
+            </div>
+            <div class="admin-modal-footer">
+                <button class="btn-glass" onclick="closeChangePasswordModal()" style="padding: 10px 24px;">إلغاء</button>
+                <button type="submit" form="admin-change-password-form" class="btn-gold" style="padding: 10px 24px;"><i class="fa-solid fa-save"></i> حفظ</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- --- APP SCRIPTS --- -->
+    <script src="supabase-config.js"></script>
+    <script src="translations.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>

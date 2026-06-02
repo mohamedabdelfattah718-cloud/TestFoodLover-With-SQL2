@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="مطعم Food Lover - أشهى المأكولات العالمية والشرقية المحضرة بشغف وبأيدي أمهر الطهاة في أجواء فاخرة وراقية. احجز طاولتك الآن واستمتع بتجربة طعام استثنائية.">
+    <title>مطعم Food Lover | تجربة طعام فاخرة واستثنائية</title>
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Core Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- --- BACKGROUND GLOWS --- -->
+    <div class="gold-glow" style="top: 10%; right: -5%;"></div>
+    <div class="gold-glow" style="top: 40%; left: -10%;"></div>
+    <div class="gold-glow" style="top: 70%; right: -5%;"></div>
+
+    <!-- --- HEADER / NAVIGATION --- -->
+    <header id="header">
+        <div class="nav-container">
+            <!-- Logo -->
+            <a href="#" class="logo" id="nav-logo">
+                <img src="logo.png" alt="Food Lover Logo">
+                <span class="logo-text">Food Lover</span>
+            </a>
+
+            <!-- Nav Links -->
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active" id="link-home" data-i18n="nav-home">الرئيسية</a>
+                <a href="#about" class="nav-link" id="link-about" data-i18n="nav-about">من نحن</a>
+                <a href="#offers" class="nav-link" id="link-offers" data-i18n="nav-offers">العروض الخاصة</a>
+                <a href="#menu" class="nav-link" id="link-menu" data-i18n="nav-menu">قائمة الطعام</a>
+                <a href="#gallery" class="nav-link" id="link-gallery" data-i18n="nav-gallery">المعرض</a>
+                <a href="#reviews" class="nav-link" id="link-reviews" data-i18n="nav-reviews">آراء عملائنا</a>
+                <a href="scientists.html" class="nav-link" id="link-scientists" data-i18n="nav-scientists">طلبات العلماء</a>
+                <a href="#booking" class="nav-link" id="link-booking" data-i18n="nav-booking">حجز طاولة</a>
+            </nav>
+
+            <!-- Actions -->
+            <div class="nav-actions">
+                <!-- Theme Toggle -->
+                <div class="nav-icon" id="theme-toggle-btn" title="تغيير المظهر">
+                    <i class="fa-solid fa-sun"></i>
+                </div>
+                <!-- Language Toggle -->
+                <div class="nav-icon" id="lang-toggle-btn" title="تغيير اللغة" style="font-weight: 700; font-size: 1.1rem; display: flex; align-items: center; justify-content: center;">
+                    EN
+                </div>
+                <!-- Cart Icon -->
+                <div class="nav-icon" id="cart-toggle-btn" title="سلة المشتريات">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge" id="cart-badge-count">0</span>
+                </div>
+                <!-- Menu Toggle (Mobile) -->
+                <div class="menu-toggle nav-icon" id="mobile-menu-toggle" title="القائمة">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- --- HERO SECTION --- -->
+    <section class="hero" id="home">
+        <div class="hero-bg" id="hero-background"></div>
+        <div class="hero-content">
+            <span id="hero-subtitle" data-i18n="hero-subtitle">أهلاً بكم في مطعم Food Lover الفاخر</span>
+            <h1 id="hero-title"><span data-i18n="hero-title-main" style="background: none; -webkit-text-fill-color: initial; display: inline;">عشق المأكولات الفاخرة </span><span data-i18n="hero-title-span">في كل طبق</span></h1>
+            <p id="hero-description" data-i18n="hero-desc">نقدم لكم تشكيلة ساحرة من الأطباق المحضرة بأجود المكونات الطازجة والتوابل النادرة لتستمتعوا بتجربة مذاق فريدة تحفر في الذاكرة.</p>
+            <div class="hero-btns">
+                <a href="#booking" class="btn-gold" id="hero-btn-book"><i class="fa-regular fa-calendar-check"></i> <span data-i18n="btn-book">احجز طاولتك الآن</span></a>
+                <a href="#menu" class="btn-glass" id="hero-btn-menu" data-i18n="btn-menu">اكتشف قائمتنا</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- ABOUT SECTION --- -->
+    <section class="about" id="about">
+        <div class="about-img-wrapper" id="about-images">
+            <div class="about-img-frame">
+                <img src="about_img.png" alt="أشهى الأطباق في مطعم فود لوفر">
+                <div class="about-badge" id="about-experience-badge">
+                    <h3>+١٥</h3>
+                    <p>عاماً من الخبرة</p>
+                </div>
+            </div>
+        </div>
+        <div class="about-content" id="about-text-content">
+            <div class="section-title" style="text-align: right; margin-bottom: 30px;">
+                <span>قصتنا وشغفنا</span>
+                <h2>فخامة الضيافة وأصالة المذاق</h2>
+            </div>
+            <p>بدأت رحلتنا في مطعم Food Lover بشغف بسيط: تحويل كل وجبة إلى لوحة فنية وقصة تروى. نحن لا نقدم طعاماً فحسب، بل نسج تجربة حسية فريدة تجمع بين دفء الضيافة التقليدية وأناقة الطهي العصري.</p>
+            <p>يختار طهاتنا المكونات بعناية فائقة من المزارع المحلية مباشرة، لضمان أعلى مستويات الطزاجة والجودة في كل لقمة تتناولها في أجوائنا الراقية المصممة خصيصاً لتمنحك الراحة والرفاهية.</p>
+            
+            <div class="about-features">
+                <div class="feature-item" id="feat-1">
+                    <div class="feature-icon-wrapper"><i class="fa-solid fa-carrot"></i></div>
+                    <div>
+                        <h4>مكونات طازجة ١٠٠٪</h4>
+                        <p>نعتمد على أجود المحاصيل والمكونات العضوية يومياً.</p>
+                    </div>
+                </div>
+                <div class="feature-item" id="feat-2">
+                    <div class="feature-icon-wrapper"><i class="fa-solid fa-utensils"></i></div>
+                    <div>
+                        <h4>طهاة ذوي خبرة عالمية</h4>
+                        <p>نخبة من أمهر الطهاة المحترفين لإعداد أشهى الأطباق.</p>
+                    </div>
+                </div>
+                <div class="feature-item" id="feat-3">
+                    <div class="feature-icon-wrapper"><i class="fa-solid fa-champagne-glasses"></i></div>
+                    <div>
+                        <h4>أجواء راقية وفاخرة</h4>
+                        <p>تصميم داخلي ساحر وإضاءة مريحة تناسب كافة مناسباتكم.</p>
+                    </div>
+                </div>
+                <div class="feature-item" id="feat-4">
+                    <div class="feature-icon-wrapper"><i class="fa-solid fa-circle-check"></i></div>
+                    <div>
+                        <h4>خدمة ضيافة ملكية</h4>
+                        <p>طاقم مدرب باحترافية لتلبية جميع طلباتكم بابتسامة.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- SPECIAL OFFERS SECTION --- -->
+    <section class="offers" id="offers">
+        <div class="section-title">
+            <span>عروض اليوم الخاصة</span>
+            <h2>عروض حصرية لا تقاوم</h2>
+        </div>
+        <div class="offers-container" id="offers-list">
+            <!-- Offer 1 -->
+            <div class="offer-card" id="offer-1">
+                <span class="offer-badge">خصم ٢٥٪</span>
+                <div class="offer-img-wrapper">
+                    <img src="offer1.png" alt="وجبة الغداء الملكية">
+                </div>
+                <h3>وجبة الغداء الملكية</h3>
+                <p>استمتع بتشكيلتنا المميزة من المشويات الفاخرة مع المقبلات الطازجة والمشروب المنعش بسعر خاص.</p>
+                <div class="offer-price">
+                    <span class="price-new">٧٥ ج.م</span>
+                    <span class="price-old">١٠٠ ج.م</span>
+                </div>
+                <button class="btn-gold offer-order-btn" data-id="offer-1-item" data-title="وجبة الغداء الملكية" data-price="75" data-img="offer1.png">احصل على العرض</button>
+            </div>
+
+            <!-- Offer 2 -->
+            <div class="offer-card" id="offer-2">
+                <span class="offer-badge">خصم ٣٠٪</span>
+                <div class="offer-img-wrapper">
+                    <img src="offer2.png" alt="كومبو اللمة والمشاركة">
+                </div>
+                <h3>كومبو اللمة والمشاركة</h3>
+                <p>مجموعة مثالية للعائلة أو الأصدقاء تضم بيتزا إيطالية عملاقة وبطاطا مقرمشة وحلقات البصل الشهية.</p>
+                <div class="offer-price">
+                    <span class="price-new">١٠٥ ج.م</span>
+                    <span class="price-old">١٥٠ ج.م</span>
+                </div>
+                <button class="btn-gold offer-order-btn" data-id="offer-2-item" data-title="كومبو اللمة والمشاركة" data-price="105" data-img="offer2.png">احصل على العرض</button>
+            </div>
+
+            <!-- Offer 3 -->
+            <div class="offer-card" id="offer-3">
+                <span class="offer-badge">عسل مجاني</span>
+                <div class="offer-img-wrapper">
+                    <img src="offer3.png" alt="حلوى اللحظات السعيدة">
+                </div>
+                <h3>حلوى اللحظات السعيدة</h3>
+                <p>فطائر البانكيك اللذيذة المغطاة بالتوت البري الطازج تقدم مع عسل السدر الطبيعي الفاخر مجاناً.</p>
+                <div class="offer-price">
+                    <span class="price-new">٣٥ ج.م</span>
+                    <span class="price-old">٥٠ ج.م</span>
+                </div>
+                <button class="btn-gold offer-order-btn" data-id="offer-3-item" data-title="حلوى اللحظات السعيدة" data-price="35" data-img="offer3.png">احصل على العرض</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- MENU SECTION --- -->
+    <section class="menu" id="menu">
+        <div class="section-title">
+            <span>اختر ما تشتهي</span>
+            <h2>قائمة الأطباق الفريدة</h2>
+        </div>
+
+        <!-- Menu Tabs Categories -->
+        <div class="menu-tabs" id="menu-categories-tabs">
+            <div class="menu-tab active" data-category="all" id="tab-all">
+                <i class="fa-solid fa-border-all"></i> الكل
+            </div>
+            <div class="menu-tab" data-category="breakfast" id="tab-breakfast">
+                <img src="breckfastIcon.png" alt="Breakfast Icon"> الفطور
+            </div>
+            <div class="menu-tab" data-category="lunch" id="tab-lunch">
+                <img src="lunchIcon.png" alt="Lunch Icon"> الغداء
+            </div>
+            <div class="menu-tab" data-category="dinner" id="tab-dinner">
+                <img src="dinnerIcon.png" alt="Dinner Icon"> العشاء
+            </div>
+            <div class="menu-tab" data-category="dessert" id="tab-dessert">
+                <img src="dessertIcon.png" alt="Dessert Icon"> الحلويات
+            </div>
+        </div>
+
+        <!-- Menu Grid Container -->
+        <div class="menu-grid" id="menu-items-grid">
+            <!-- Will be populated dynamically by app.js from localStorage -->
+        </div>
+    </section>
+
+    <!-- --- GALLERY SECTION --- -->
+    <section class="gallery" id="gallery">
+        <div class="section-title">
+            <span>روعة المنظر ولذة الطعم</span>
+            <h2>معرض الأجواء والأطباق</h2>
+        </div>
+        <div class="gallery-grid" id="gallery-container">
+            <div class="gallery-item" data-index="0">
+                <img src="gallery1.jpeg" alt="فخامة القاعة في مطعم فود لوفر">
+                <div class="gallery-overlay">
+                    <i class="fa-regular fa-image"></i>
+                    <h4>أناقة الصالة والضيافة</h4>
+                </div>
+            </div>
+            <div class="gallery-item" data-index="1">
+                <img src="gallery2.jpeg" alt="تجهيز الطاولات والمناسبات الخاصة">
+                <div class="gallery-overlay">
+                    <i class="fa-regular fa-image"></i>
+                    <h4>جلساتنا الرومانسية الدافئة</h4>
+                </div>
+            </div>
+            <div class="gallery-item" data-index="2">
+                <img src="gallery3.jpeg" alt="تفاصيل تحضير أشهى المأكولات">
+                <div class="gallery-overlay">
+                    <i class="fa-regular fa-image"></i>
+                    <h4>عشق واهتمام بالتفاصيل</h4>
+                </div>
+            </div>
+            <div class="gallery-item" data-index="3">
+                <img src="gallery4.jpeg" alt="المشروبات المنعشة والمقبلات">
+                <div class="gallery-overlay">
+                    <i class="fa-regular fa-image"></i>
+                    <h4>مشروبات وحلويات فاخرة</h4>
+                </div>
+            </div>
+            <div class="gallery-item" data-index="4">
+                <img src="gallery5.jpeg" alt="ركن كبار الشخصيات VIP">
+                <div class="gallery-overlay">
+                    <i class="fa-regular fa-image"></i>
+                    <h4>جلسات VIP الفخمة</h4>
+                </div>
+            </div>
+            <div class="gallery-item" data-index="5">
+                <img src="gallery6.jpeg" alt="الطهي الحي المباشر">
+                <div class="gallery-overlay">
+                    <i class="fa-regular fa-image"></i>
+                    <h4>إبداع طهاتنا أمام عينيك</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- REVIEWS / TESTIMONIALS SECTION --- -->
+    <section class="reviews" id="reviews">
+        <div class="section-title">
+            <span>رأي عائلتنا الكبيرة</span>
+            <h2>ماذا قالوا عن تجربتهم؟</h2>
+        </div>
+        <div class="reviews-container" id="reviews-list">
+            <!-- Review 1 -->
+            <div class="review-card" id="rev-1">
+                <i class="fa-solid fa-quote-left review-icon"></i>
+                <div class="review-rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p>"تجربة تفوق الوصف! الأجواء هادئة وراقية للغاية، وطعم ستيك الأنجوس كان لا يقاوم ومطهي بدقة متناهية. طاقم الضيافة ودود ومحترف للغاية. بالتأكيد سأكرر الزيارة قريباً."</p>
+                <div class="review-user">
+                    <div class="review-user-avatar">ع</div>
+                    <div class="review-user-info">
+                        <h4>عبد الرحمن العتيبي</h4>
+                        <span>ناقد طعام هادئ</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="review-card" id="rev-2">
+                <i class="fa-solid fa-quote-left review-icon"></i>
+                <div class="review-rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p>"عشق لا ينتهي لبانكيك التوت وعسل السدر! أطباق الفطور ممتازة ومثالية لبدء اليوم بطاقة إيجابية. الخدمة سريعة بالرغم من ازدحام المكان، والتصميم الزجاجي يضفي رونقاً مذهلاً."</p>
+                <div class="review-user">
+                    <div class="review-user-avatar">س</div>
+                    <div class="review-user-info">
+                        <h4>سارة الحربي</h4>
+                        <span>مصممة ديكور</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="review-card" id="rev-3">
+                <i class="fa-solid fa-quote-left review-icon"></i>
+                <div class="review-rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <p>"مطعم مميز بكل المقاييس. جربنا البرجر بصلصة الكمأ وكان رائعاً بكل تفاصيله. العروض والخصومات حقيقية وممتازة مقارنة بجودة الطعام والخدمة. أنصح بالزيارة وبشدة."</p>
+                <div class="review-user">
+                    <div class="review-user-avatar">م</div>
+                    <div class="review-user-info">
+                        <h4>محمد الشمري</h4>
+                        <span>مهندس برمجيات</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- BOOKING / CONTACT SECTION --- -->
+    <section class="booking" id="booking">
+        <div class="section-title">
+            <span>تفضل بزيارتنا</span>
+            <h2>احجز طاولتك الفاخرة</h2>
+        </div>
+        <div class="contact-grid" id="contact-panel">
+            <!-- Reservation Form -->
+            <div class="booking-form-wrapper">
+                <h3>تأكيد الحجز اللحظي</h3>
+                <p>يرجى ملء النموذج أدناه لتأكيد حجز طاولتك المفضلة في ثوانٍ معدودة وسيتواصل معكم فريقنا فوراً.</p>
+                <form class="booking-form" id="restaurant-booking-form">
+                    <div class="form-group">
+                        <label for="book-name">الاسم الكامل *</label>
+                        <input type="text" id="book-name" class="form-control" placeholder="اكتب اسمك الثلاثي" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="book-phone">رقم الهاتف *</label>
+                        <input type="tel" id="book-phone" class="form-control" placeholder="01xxxxxxxxx" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="book-email">البريد الإلكتروني</label>
+                        <input type="email" id="book-email" class="form-control" placeholder="name@domain.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="book-guests">عدد الأفراد *</label>
+                        <select id="book-guests" class="form-control" required>
+                            <option value="1">فرد واحد</option>
+                            <option value="2" selected>فردين (طاولة ثنائية)</option>
+                            <option value="3">٣ أفراد</option>
+                            <option value="4">٤ أفراد</option>
+                            <option value="5">٥ أفراد</option>
+                            <option value="6">عائلة (أكثر من ٦ أفراد)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="book-date">التاريخ المفضل *</label>
+                        <input type="date" id="book-date" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="book-time">وقت الحجز *</label>
+                        <select id="book-time" class="form-control" required>
+                            <option value="13:00">01:00 م (الغداء)</option>
+                            <option value="15:00">03:00 م (الغداء)</option>
+                            <option value="17:00">05:00 م (عصرًا)</option>
+                            <option value="19:00" selected>07:00 م (العشاء)</option>
+                            <option value="21:00">09:00 م (العشاء)</option>
+                            <option value="23:00">11:00 م (عشاء متأخر)</option>
+                        </select>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="book-notes">طلبات خاصة</label>
+                        <textarea id="book-notes" class="form-control" placeholder="طاولة بجوار النافذة، مناسبة خاصة (عيد ميلاد، ذكرى زواج)، إلخ."></textarea>
+                    </div>
+                    <div class="full-width">
+                        <button type="submit" class="btn-gold btn-booking" id="book-submit-btn"><i class="fa-regular fa-bell"></i> إتمام حجز الطاولة</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Contact Information Info Card -->
+            <div class="contact-info-wrapper">
+                <!-- Card 1 -->
+                <div class="contact-info-card" id="contact-info-1">
+                    <div class="contact-info-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                    <div class="contact-info-text">
+                        <h4>موقعنا الفاخر</h4>
+                        <p>شارع التسعين، التجمع الخامس، القاهرة، مصر</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="contact-info-card" id="contact-info-2">
+                    <div class="contact-info-icon"><i class="fa-solid fa-phone-volume"></i></div>
+                    <div class="contact-info-text">
+                        <h4>الحجوزات والاستفسار</h4>
+                        <p>الهاتف: ١٩٧٧٧ (الخط الساخن)</p>
+                        <p>واتساب: ٠١٠١٢٣٤٥٦٧٨</p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="contact-info-card" id="contact-info-3">
+                    <div class="contact-info-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+                    <div class="contact-info-text">
+                        <h4>مراسلتنا إلكترونياً</h4>
+                        <p>البريد: info@foodlover.com</p>
+                        <p>الدعم الفني: support@foodlover.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- FOOTER --- -->
+    <footer>
+        <div class="footer-grid">
+            <!-- Col 1: About -->
+            <div class="footer-column footer-about" id="footer-col-1">
+                <h3>Food Lover</h3>
+                <p>مفهوم رائد في عالم الطهي الفاخر، نقدم أرقى معايير الضيافة وأجود المأكولات العالمية المحضرة بشغف وحب دائم.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" title="تويتر (إكس)"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="social-link" title="إنستغرام"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link" title="فيسبوك"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-link" title="تيك توك"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+            
+            <!-- Col 2: Quick Links -->
+            <div class="footer-column" id="footer-col-2">
+                <h3>روابط سريعة</h3>
+                <div class="footer-links">
+                    <a href="#home">الرئيسية</a>
+                    <a href="#about">من نحن</a>
+                    <a href="#offers">العروض الخاصة</a>
+                    <a href="#menu">قائمة الطعام</a>
+                    <a href="#gallery">المعرض</a>
+                    <a href="#reviews">آراء عملائنا</a>
+                    <a href="#booking">حجز طاولة</a>
+                </div>
+            </div>
+
+            <!-- Col 3: Hours -->
+            <div class="footer-column" id="footer-col-3">
+                <h3>أوقات العمل</h3>
+                <div class="footer-hours-row">
+                    <span>السبت - الأربعاء</span>
+                    <span>١٢:٠٠ م - ١٢:٠٠ ص</span>
+                </div>
+                <div class="footer-hours-row">
+                    <span>الخميس - الجمعة</span>
+                    <span>٠١:٠٠ م - ٠٢:٠٠ ص</span>
+                </div>
+                <div class="footer-hours-row" style="border-bottom: none;">
+                    <span>جلسات الإفطار (يومياً)</span>
+                    <span>٠٦:٠٠ ص - ١١:٠٠ ص</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; ٢٠٢٦ مطعم Food Lover. جميع الحقوق محفوظة.</p>
+            <p>
+                <a href="admin.html" class="footer-admin-link" target="_blank" id="admin-panel-link"><i class="fa-solid fa-lock"></i> لوحة تحكم صاحب المطعم</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- --- CART OVERLAY SIDEBAR --- -->
+    <div class="cart-backdrop" id="cart-backdrop"></div>
+    <div class="cart-overlay" id="cart-sidebar">
+        <div class="cart-header">
+            <h2><i class="fa-solid fa-bag-shopping"></i> سلة طلباتك</h2>
+            <span class="cart-close-btn" id="cart-close-btn">&times;</span>
+        </div>
+        <div class="cart-body" id="cart-items-container">
+            <!-- Dynamic Cart Items populated by app.js -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-summary-row">
+                <span>المجموع الفرعي:</span>
+                <span id="cart-subtotal">٠ ج.م</span>
+            </div>
+            <div class="cart-summary-row">
+                <span>الضريبة (١٥٪):</span>
+                <span id="cart-tax">٠ ج.م</span>
+            </div>
+            <div class="cart-summary-row total">
+                <span>الإجمالي الكلي:</span>
+                <span id="cart-total-price">٠ ج.م</span>
+            </div>
+            <button class="btn-gold cart-checkout-btn" id="cart-checkout-btn"><i class="fa-solid fa-circle-check"></i> إرسال الطلب للمطبخ</button>
+        </div>
+    </div>
+
+    <!-- --- LIGHTBOX MODAL --- -->
+    <div class="lightbox" id="gallery-lightbox">
+        <span class="lightbox-close" id="lightbox-close-btn">&times;</span>
+        <div class="lightbox-btn prev" id="lightbox-prev-btn"><i class="fa-solid fa-chevron-right"></i></div>
+        <div class="lightbox-container">
+            <img src="" alt="عرض صورة المعرض" id="lightbox-active-img">
+        </div>
+        <div class="lightbox-btn next" id="lightbox-next-btn"><i class="fa-solid fa-chevron-left"></i></div>
+    </div>
+
+    <!-- --- RESERVATION SUCCESS MODAL --- -->
+    <div class="reservation-success-modal" id="success-modal">
+        <div class="success-card">
+            <div class="success-icon-wrapper">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <h3 id="success-modal-title">تم استلام طلب حجزك بنجاح!</h3>
+            <p id="success-modal-desc">يسعدنا اختياركم لمطعمنا الدافئ. لقد أرسلنا تفاصيل الحجز إلى رقم جوالك، وسنكون بانتظارك في الوقت المحدد لنقدم لك تجربة ملوكية لا تُنسى.</p>
+            <button class="btn-gold" id="success-modal-close-btn" style="width: 100%;">شكرًا جزيلاً</button>
+        </div>
+    </div>
+
+    <!-- --- APP JAVASCRIPT --- -->
+    <script src="supabase-config.js"></script>
+    <script src="translations.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
